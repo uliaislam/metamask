@@ -1,27 +1,15 @@
 **Project Title**
-
-
-
 Blockchain Voting System (Smart Contract on Sepolia Testnet)
 
 
 
 **Description**
-
-
-
 This project implements a simple decentralized voting system using Solidity. Users can vote for predefined candidates, and each vote is recorded on the blockchain. The system ensures only valid candidates can receive votes and provides transparency through blockchain events.
-
-
-
 
 
 **Contract Summary**
 
-
-
 **State Variables**
-
 
 
 *mapping(string => uint) public votes;   // stores vote count for each candidate*
@@ -135,9 +123,6 @@ Sepolia Testnet
 **Interaction TX:**
 
 *https://sepolia.etherscan.io/tx/0xcb666a8a9e6148022a478513de875cfc390934bec4287ad66f0d9281a3e138c8*
-
-
-
 
 
 
